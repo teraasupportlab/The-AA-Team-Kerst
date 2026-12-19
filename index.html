@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="nl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0a0b10">
+<meta name="robots" content="noindex"><title>The AA-Team | Steek de lichtjes AAn – kerstshow</title><link rel="stylesheet" href="style.css?v=3"></head>
+<body>
+<canvas id="gl" aria-label="3D-kerstconcert van The AA-Team"></canvas>
+<p id="maker">Gemaakt in <span style="white-space:nowrap">co-creatie</span> met AI</p>
+<div class="hud" id="hud">
+ <header><img src="assets/logo.png" alt="Ter AA"><div><b>THE AA-TEAM</b><span id="section">Kerstshow</span></div></header>
+ <div id="karaoke" aria-live="off"></div>
+ <footer>
+  <div class="fun"><button id="cheer">Juich <kbd>J</kbd></button><button id="confetti">Confetti <kbd>C</kbd></button><button id="phones" aria-pressed="false">Lampjes <kbd>L</kbd></button></div>
+  <div class="bar"><button id="play" class="play" aria-label="Pauzeren">❚❚</button><span id="now">0:00</span><input id="seek" type="range" min="0" max="1" step=".0005" value="0" aria-label="Positie in het lied"><span id="dur">0:00</span>
+  <select id="cam" aria-label="Camera"><option value="auto">Regie: automatisch</option></select>
+  <button id="calm" aria-pressed="false">Rustig</button><button id="mute" aria-pressed="false">Geluid aan</button><button id="full">Volledig scherm</button></div>
+ </footer>
+</div>
+<div id="intro"><div class="card">
+ <p class="over">Het kerstoptreden van The AA-Team</p><h1>Steek de lichtjes <em>AA</em>n</h1>
+ <p id="state">Het publiek komt binnen…</p>
+ <div class="starts"><button id="go" class="primary" disabled>Start de show</button><button id="goCalm" disabled>Rustige show</button></div>
+ <p class="small"><span id="duur"></span> De rustige show heeft minder beweging en licht.</p>
+</div></div>
+<script src="song.js?v=3"></script><script src="robots.js?v=3"></script><script src="audio.js?v=3"></script><script src="engine.js?v=3"></script><script src="kerst.js?v=3"></script><script src="show.js?v=3"></script>
+</body></html>
